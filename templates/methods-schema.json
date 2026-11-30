@@ -1,0 +1,39 @@
+{
+  "_note": "要素字段、参数表与复现清单模板（示例，不冒充正式案例结果）。result.json 按此结构产出。",
+  "parameter_example": {
+    "name": "learning_rate",
+    "value": "1e-4",
+    "unit": "",
+    "target": "Adam optimizer",
+    "source": "config/train.yaml 第 12 行"
+  },
+  "dataset_example": {
+    "name": "ImageNet-1k",
+    "version": "ILSVRC2012",
+    "size": "1.28M train / 50k val",
+    "preprocessing": "resize 224x224, center crop, normalize",
+    "split": "官方 train/val 划分，随机种子 42",
+    "usage": "train 训练，val 选模型，test 最终评测"
+  },
+  "reproducibility_checklist": {
+    "code_version": "<git commit hash 或版本>",
+    "environment": "<Python/框架/依赖版本>",
+    "seed": "<随机种子>",
+    "commands": ["<训练命令>", "<评测命令>"],
+    "data_access": "<数据获取方式>"
+  },
+  "result_fields": {
+    "case_id": "<from /input/case.json>",
+    "status": "success | partial | failed",
+    "output_contract": {},
+    "methods_section": "<方法与实验章节正文>",
+    "steps": [{"input": "", "operation": "", "output": "", "condition": ""}],
+    "parameters": [{"name": "", "value": "", "unit": "", "target": "", "source": ""}],
+    "datasets": [{"name": "", "version": "", "size": "", "preprocessing": "", "split": "", "usage": ""}],
+    "controls": [{"baseline": "", "version": "", "same_budget": true, "metric": "", "statistics": ""}],
+    "reproducibility": {},
+    "gaps": [{"item": "", "source": "", "question": ""}],
+    "limitations": [{"scenario": "", "detail": ""}],
+    "sources": [], "uncertainty": [], "change_log": []
+  }
+}
