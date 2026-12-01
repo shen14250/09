@@ -1,0 +1,18 @@
+{
+  "_note": "完整结果骨架，不是正式案例答案；参数必须来自本次实际材料。",
+  "case_id": "<from /input/case.json>",
+  "status": "success | partial | failed",
+  "status_reason": "<完成范围与状态原因>",
+  "output_contract": {},
+  "methods_section": "<可直接进入论文的完整方法与实验章节正文>",
+  "steps": [{"id": "S1", "input": "<输入>", "operation": "<实际操作>", "output": "<输出>", "condition": "<判断条件或 null>", "source": "<代码、配置或日志位置>"}],
+  "parameters": [{"name": "<参数名>", "value": "<取值；未知则 unknown>", "unit": "<单位或空字符串>", "target": "<作用对象>", "source": "<文件、行号、日志或代码位置>", "evidence_type": "configured | observed | reported | inferred"}],
+  "datasets": [{"name": "<数据集名>", "version": "<版本或 unknown>", "size": "<规模或 unknown>", "preprocessing": "<预处理>", "split": "<比例、随机方式与种子>", "usage": "<训练、验证或测试用途>"}],
+  "controls": [{"baseline": "<对照对象>", "version": "<版本或 unknown>", "same_budget": "<true、false 或 unknown>", "metric": "<评价指标>", "statistics": "<重复次数与统计方法>"}],
+  "reproducibility": {"code_version": "<版本或 unknown>", "environment": "<依赖与硬件或 unknown>", "seed": "<种子或 unknown>", "commands": ["<实际命令；未知则空数组并列入 gaps>"], "data_access": "<数据获取方式或 unknown>"},
+  "gaps": [{"item": "<缺失或冲突项>", "source": "<已检查的材料>", "question": "<需作者确认的问题>"}],
+  "limitations": [{"scenario": "<具体失效场景>", "detail": "<影响与适用边界>"}],
+  "sources": [{"path": "<实际材料路径>", "how": "<读取方式>"}],
+  "uncertainty": [{"item": "<不确定项>", "why": "<原因>", "action": "<处置>"}],
+  "change_log": [{"time": "<ISO 时间>", "what": "<改动>", "why": "<原因>"}]
+}
